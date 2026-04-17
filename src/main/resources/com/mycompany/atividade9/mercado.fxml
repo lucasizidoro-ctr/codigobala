@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+<?import javafx.geometry.Insets?>
+<VBox id="mercado" alignment="CENTER" spacing="20.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.atividade9.PrimaryController">
+
+    <children>
+
+        <Label text="Você encontrou suprimentos"/>
+
+        <Button text="Explorar mais"
+                onAction="#abrirZumbi"/>
+   <Button text="Voltar para a rua"
+                onAction="#voltarRua"/>
+    </children>
+<padding>
+      <Insets bottom="60.0" left="60.0" right="60.0" top="60.0" />
+   </padding>
+</VBox>

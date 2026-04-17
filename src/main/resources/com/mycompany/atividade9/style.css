@@ -1,0 +1,35 @@
+/* ABRIGO */
+#abrigo {
+    -fx-background-image: url("/com/mycompany/atividade9/abrigo.png");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+
+}
+
+/* RUA */
+#rua {
+    -fx-background-image: url("/com/mycompany/atividade9/rua.png");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+}
+
+/* MERCADO */
+#mercado {
+    -fx-background-image: url("/com/mycompany/atividade9/mercado.png");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+}
+
+/* ZUMBI */
+#zumbi {
+    -fx-background-image: url("/com/mycompany/atividade9/zumbi.png");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+}
+
+/* FINAL */
+#final {
+    -fx-background-image: url("/com/mycompany/atividade9/final.png");
+    -fx-background-size: cover;
+    -fx-background-position: center;
+}

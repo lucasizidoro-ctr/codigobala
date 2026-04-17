@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+<?import javafx.geometry.Insets?>
+<VBox id="zumbi" alignment="CENTER" spacing="20.0" stylesheets="@style.css" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.atividade9.PrimaryController">
+ <children>
+
+        <Label text="Um zumbi apareceu"/>
+
+        <Button text="Lutar"
+                onAction="#abrirFinal"/>
+   <Button text="Correr"
+                onAction="#correr"/>
+    </children>
+<padding>
+      <Insets bottom="70.0" left="70.0" right="70.0" top="70.0" />
+   </padding>
+</VBox>
